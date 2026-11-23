@@ -30,10 +30,10 @@ export function VideoSection() {
           viewport={{ once: true }}
           className="relative rounded-3xl overflow-hidden border-2 border-primary/30 shadow-2xl aspect-[9/16] max-w-sm mx-auto"
         >
-          {/* ✅ معرف الفيديو الأخير الخاص بك */}
+          {/* الفيديو الجديد */}
           <iframe
             className="w-full h-full"
-            src="https://www.youtube.com/embed/UFW_hy3yfRs" 
+            src="https://www.youtube.com/embed/A-S35CPuICI"
             title="Kenton Software Introduction"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
