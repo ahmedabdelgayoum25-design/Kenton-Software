@@ -3,6 +3,7 @@
 import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
 import { FiSmartphone, FiUploadCloud, FiSettings, FiMessageCircle } from "react-icons/fi";
+import { BackButton } from "@/components/BackButton"; // ✅ استيراد زر الرجوع
 
 export default function MobileAppsPage() {
   const { lang } = useLangStore();
@@ -13,9 +14,14 @@ export default function MobileAppsPage() {
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(t.whatsappMsg)}`;
 
   return (
-    <div className="min-h-screen bg-background text-textMain py-20 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-background text-textMain pt-28 pb-20 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         
+        {/* ✅ زر الرجوع */}
+        <div className="mb-8">
+          <BackButton />
+        </div>
+
         {/* Hero Section */}
         <div className="text-center max-w-3xl mx-auto mb-20">
           <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-primary to-emerald-400">

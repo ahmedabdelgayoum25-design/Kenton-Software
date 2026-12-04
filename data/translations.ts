@@ -5,7 +5,7 @@ export const translations = {
       about: "من نحن",
       products: "المنتجات",
       accessories: "الإكسسوارات",
-      mobileApps: "تطبيقات الموبايل", // ✅ جديد
+      mobileApps: "تطبيقات الموبايل",
       services: "برامج وصيانة السوفت وير",
       contact: "تواصل معنا",
     },
@@ -84,14 +84,12 @@ export const translations = {
       vision: "رؤيتنا",
       visionDesc: "أن نكون الخيار الأول للشركات في رواندا وأفريقيا في مجال الأنظمة الإدارية المتكاملة.",
     },
-    // ✅ قسم البروفايل الجديد
     founder: {
       title: "تعرف على المؤسس",
-      name: "م. كينتون",
-      bio: "مطور برمجيات شغوف بخبرة تتجاوز X سنوات في بناء أنظمة الويب وتطبيقات الموبايل. أسست Kenton Software لتقديم حلول تقنية متكاملة تساعد الشركات على النمو.",
+      name: "Ahmed Azrag", // ✅ تم التعديل
+      bio: "مطور برمجيات شغوف بخبرة تتجاوز 3 سنوات في بناء أنظمة الويب وتطبيقات الموبايل. أسست Kenton Software لتقديم حلول تقنية متكاملة تساعد الشركات على النمو.", // ✅ تم التعديل
       contactMe: "تواصل معي مباشرة",
     },
-    // ✅ صفحة تطبيقات الموبايل الجديدة
     mobileApps: {
       title: "تطبيقات الموبايل",
       heroTitle: "نصنع تطبيقات موبايل تسبق عصرها",
@@ -258,7 +256,7 @@ export const translations = {
       about: "About Us",
       products: "Products",
       accessories: "Accessories",
-      mobileApps: "Mobile Apps", // ✅ جديد
+      mobileApps: "Mobile Apps",
       services: "Software & Maintenance",
       contact: "Contact",
     },
@@ -337,14 +335,12 @@ export const translations = {
       vision: "Our Vision",
       visionDesc: "To be the first choice for businesses in Rwanda and Africa for integrated management systems.",
     },
-    // ✅ قسم البروفايل الجديد
     founder: {
       title: "Meet the Founder",
-      name: "Eng. Kenton",
-      bio: "A passionate software developer with over X years of experience in building web systems and mobile apps. I founded Kenton Software to provide integrated tech solutions that help businesses grow.",
+      name: "Ahmed Azrag", // ✅ Updated
+      bio: "A passionate software developer with over 3 years of experience in building web systems and mobile apps. I founded Kenton Software to provide integrated tech solutions that help businesses grow.", // ✅ Updated
       contactMe: "Contact Me Directly",
     },
-    // ✅ صفحة تطبيقات الموبايل الجديدة
     mobileApps: {
       title: "Mobile Apps",
       heroTitle: "We Build Mobile Apps Ahead of Their Time",
