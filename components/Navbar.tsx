@@ -21,8 +21,9 @@ export function Navbar() {
     { href: "/about", label: t.nav.about },
     { href: "/products", label: t.nav.products },
     { href: "/accessories", label: t.nav.accessories },
-    { href: "/mobile-apps", label: t.nav.mobileApps }, // ✅ رابط الموبايل الجديد
+    { href: "/mobile-apps", label: t.nav.mobileApps },
     { href: "/services", label: t.nav.services },
+    { href: "/hardware", label: t.nav.hardware }, // ✅ رابط الهاردوير الجديد
     { href: "/contact", label: t.nav.contact },
   ];
 
@@ -45,13 +46,13 @@ export function Navbar() {
               <span className="text-xl font-bold text-textMain">Software</span>
             </Link>
           </div>
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-6"> {/* تقليل المسافة قليلاً لاستيعاب الرابط الجديد */}
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="text-textMuted hover:text-primary transition-colors font-medium">
+              <Link key={link.href} href={link.href} className="text-textMuted hover:text-primary transition-colors font-medium text-sm lg:text-base">
                 {link.label}
               </Link>
             ))}
-            <button onClick={toggleLang} className="flex items-center gap-2 bg-surface border border-white/10 px-4 py-2 rounded-lg text-textMain hover:border-primary transition-colors">
+            <button onClick={toggleLang} className="flex items-center gap-2 bg-surface border border-white/10 px-4 py-2 rounded-lg text-textMain hover:border-primary transition-colors text-sm">
               <Globe size={18} /> {lang === "ar" ? "English" : "Arabic"}
             </button>
           </div>

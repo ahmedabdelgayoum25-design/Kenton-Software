@@ -6,7 +6,8 @@ export const translations = {
       products: "المنتجات",
       accessories: "الإكسسوارات",
       mobileApps: "تطبيقات الموبايل",
-      services: "برامج وصيانة السوفت وير",
+      services: "برامج وصيانة السوفت وير", // سنبقي الاسم كما هو أو يمكنك تغييره لـ "الخدمات"
+      hardware: "صيانة الهاردوير", // ✅ رابط جديد
       contact: "تواصل معنا",
     },
     welcome: {
@@ -76,6 +77,24 @@ export const translations = {
       maintenanceDesc: "تنظيف الملفات المؤقتة، تحسين سرعة الجهاز، وإزالة الفيروسات.",
       orderService: "اطلب الخدمة",
     },
+    // ✅ قسم الهاردوير الجديد
+    hardware: {
+      title: "صيانة الهاردوير",
+      subtitle: "خدمات صيانة وإصلاح شاملة للكمبيوترات والأجهزة.",
+      screenRepair: "إصلاح الشاشات المكسورة",
+      screenRepairDesc: "استبدال شاشات اللابتوب والكمبيوتر بأخرى أصلية وعالية الجودة.",
+      batteryRepair: "استبدال البطاريات",
+      batteryRepairDesc: "توفير بطاريات أصلية لجميع أنواع اللابتوبات لضمان عمر أطول.",
+      keyboardRepair: "إصلاح الكيبورد والماوس",
+      keyboardRepairDesc: "إصلاح أو استبدال لوحات المفاتيح وأجهزة التأشير التالفة.",
+      motherboardRepair: "إصلاح اللوحات الأم",
+      motherboardRepairDesc: "فحص وإصلاح الأعطال المعقدة في اللوحات الإلكترونية.",
+      cleaning: "تنظيف الأجهزة من الداخل",
+      cleaningDesc: "إزالة الغبار وتغيير المعجون الحراري لتحسين الأداء ومنع الحرارة.",
+      upgrades: "ترقية الأجهزة (Hardware Upgrades)",
+      upgradesDesc: "تركيب رامات إضافية، أقراص SSD، أو كروت شاشة لتحسين سرعة جهازك.",
+      orderService: "اطلب الخدمة الآن",
+    },
     aboutPage: {
       title: "من نحن",
       desc: "Kenton Software هي شركة رائدة في تطوير البرمجيات، متخصصة في بناء أنظمة إدارة متكاملة للمؤسسات الصغيرة والمتوسطة. نحن نؤمن بأن التكنولوجيا يجب أن تكون بسيطة، سريعة، وآمنة.",
@@ -86,8 +105,8 @@ export const translations = {
     },
     founder: {
       title: "تعرف على المؤسس",
-      name: "Ahmed Azrag", // ✅ تم التعديل
-      bio: "مطور برمجيات شغوف بخبرة تتجاوز 3 سنوات في بناء أنظمة الويب وتطبيقات الموبايل. أسست Kenton Software لتقديم حلول تقنية متكاملة تساعد الشركات على النمو.", // ✅ تم التعديل
+      name: "Ahmed Azrag",
+      bio: "مطور برمجيات شغوف بخبرة تتجاوز 3 سنوات في بناء أنظمة الويب وتطبيقات الموبايل. أسست Kenton Software لتقديم حلول تقنية متكاملة تساعد الشركات على النمو.",
       contactMe: "تواصل معي مباشرة",
     },
     mobileApps: {
@@ -221,7 +240,7 @@ export const translations = {
     footer: {
       rights: "جميع الحقوق محفوظة Kenton Software",
       email: "kentonsoftware@gmail.com",
-      phone: "+250 796 581 584",
+      phone: "+250 796 581 584", // ✅ تم تحديث رمز الدولة لرواندا
       address: "Kigali, Rwanda",
       quickLinks: "روابط سريعة",
       contactUs: "تواصل معنا",
@@ -258,6 +277,7 @@ export const translations = {
       accessories: "Accessories",
       mobileApps: "Mobile Apps",
       services: "Software & Maintenance",
+      hardware: "Hardware Repair", // ✅ رابط جديد
       contact: "Contact",
     },
     welcome: {
@@ -327,6 +347,24 @@ export const translations = {
       maintenanceDesc: "Clean temp files, optimize PC speed, and remove viruses.",
       orderService: "Order Service",
     },
+    // ✅ قسم الهاردوير الجديد
+    hardware: {
+      title: "Hardware Repair",
+      subtitle: "Comprehensive repair and maintenance services for computers and devices.",
+      screenRepair: "Screen Replacement",
+      screenRepairDesc: "Replacing laptop and computer screens with original, high-quality ones.",
+      batteryRepair: "Battery Replacement",
+      batteryRepairDesc: "Providing original batteries for all laptop types to ensure longer life.",
+      keyboardRepair: "Keyboard & Mouse Repair",
+      keyboardRepairDesc: "Repairing or replacing damaged keyboards and pointing devices.",
+      motherboardRepair: "Motherboard Repair",
+      motherboardRepairDesc: "Diagnosing and repairing complex electronic board faults.",
+      cleaning: "Internal Cleaning",
+      cleaningDesc: "Removing dust and changing thermal paste to improve performance and prevent overheating.",
+      upgrades: "Hardware Upgrades",
+      upgradesDesc: "Installing additional RAM, SSDs, or graphics cards to boost your device's speed.",
+      orderService: "Order Service Now",
+    },
     aboutPage: {
       title: "About Us",
       desc: "Kenton Software is a leading software development company, specializing in building integrated management systems for small and medium enterprises. We believe technology should be simple, fast, and secure.",
@@ -337,8 +375,8 @@ export const translations = {
     },
     founder: {
       title: "Meet the Founder",
-      name: "Ahmed Azrag", // ✅ Updated
-      bio: "A passionate software developer with over 3 years of experience in building web systems and mobile apps. I founded Kenton Software to provide integrated tech solutions that help businesses grow.", // ✅ Updated
+      name: "Ahmed Azrag",
+      bio: "A passionate software developer with over 3 years of experience in building web systems and mobile apps. I founded Kenton Software to provide integrated tech solutions that help businesses grow.",
       contactMe: "Contact Me Directly",
     },
     mobileApps: {
@@ -472,7 +510,7 @@ export const translations = {
     footer: {
       rights: "All rights reserved Kenton Software",
       email: "kentonsoftware@gmail.com",
-      phone: "+250 796 581 584",
+      phone: "+250 796 581 584", // ✅ Updated to Rwanda code
       address: "Kigali, Rwanda",
       quickLinks: "Quick Links",
       contactUs: "Contact Us",
