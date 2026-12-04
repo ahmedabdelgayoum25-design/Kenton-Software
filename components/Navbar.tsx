@@ -20,7 +20,8 @@ export function Navbar() {
     { href: "/", label: t.nav.home },
     { href: "/about", label: t.nav.about },
     { href: "/products", label: t.nav.products },
-    { href: "/accessories", label: t.nav.accessories }, // ✅ رابط الإكسسوارات
+    { href: "/accessories", label: t.nav.accessories },
+    { href: "/mobile-apps", label: t.nav.mobileApps }, // ✅ رابط الموبايل الجديد
     { href: "/services", label: t.nav.services },
     { href: "/contact", label: t.nav.contact },
   ];

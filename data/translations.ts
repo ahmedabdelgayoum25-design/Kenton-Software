@@ -5,6 +5,7 @@ export const translations = {
       about: "من نحن",
       products: "المنتجات",
       accessories: "الإكسسوارات",
+      mobileApps: "تطبيقات الموبايل", // ✅ جديد
       services: "برامج وصيانة السوفت وير",
       contact: "تواصل معنا",
     },
@@ -82,6 +83,28 @@ export const translations = {
       missionDesc: "تمكين الشركات من خلال حلول برمجية مبتكرة تسهل العمليات اليومية وتزيد من الكفاءة.",
       vision: "رؤيتنا",
       visionDesc: "أن نكون الخيار الأول للشركات في رواندا وأفريقيا في مجال الأنظمة الإدارية المتكاملة.",
+    },
+    // ✅ قسم البروفايل الجديد
+    founder: {
+      title: "تعرف على المؤسس",
+      name: "م. كينتون",
+      bio: "مطور برمجيات شغوف بخبرة تتجاوز X سنوات في بناء أنظمة الويب وتطبيقات الموبايل. أسست Kenton Software لتقديم حلول تقنية متكاملة تساعد الشركات على النمو.",
+      contactMe: "تواصل معي مباشرة",
+    },
+    // ✅ صفحة تطبيقات الموبايل الجديدة
+    mobileApps: {
+      title: "تطبيقات الموبايل",
+      heroTitle: "نصنع تطبيقات موبايل تسبق عصرها",
+      heroDesc: "نقوم ببرمجة وتطوير تطبيقات iOS و Android عالية الأداء، ونرفعها على متجر Google Play و App Store نيابة عنك.",
+      requestBtn: "طلب تطبيقك الآن",
+      featuresTitle: "ماذا نقدم في تطبيقات الموبايل؟",
+      f1Title: "تطبيقات iOS و Android",
+      f1Desc: "استخدام أحدث التقنيات مثل React Native و Flutter لضمان أداء سريع وتجربة مستخدم ممتازة.",
+      f2Title: "الرفع على المتاجر",
+      f2Desc: "نتولى عملية رفع التطبيق على Google Play و App Store وتجاوز جميع شروط القبول.",
+      f3Title: "دعم فني وصيانة",
+      f3Desc: "متابعة مستمرة للتطبيق وتحديثه ليتوافق مع أحدث إصدارات أنظمة التشغيل.",
+      whatsappMsg: "مرحباً، أريد طلب برمجة تطبيق موبايل",
     },
     tomoPage: {
       title: "نظام ToMo",
@@ -235,6 +258,7 @@ export const translations = {
       about: "About Us",
       products: "Products",
       accessories: "Accessories",
+      mobileApps: "Mobile Apps", // ✅ جديد
       services: "Software & Maintenance",
       contact: "Contact",
     },
@@ -312,6 +336,28 @@ export const translations = {
       missionDesc: "Empowering businesses through innovative software solutions that simplify daily operations and increase efficiency.",
       vision: "Our Vision",
       visionDesc: "To be the first choice for businesses in Rwanda and Africa for integrated management systems.",
+    },
+    // ✅ قسم البروفايل الجديد
+    founder: {
+      title: "Meet the Founder",
+      name: "Eng. Kenton",
+      bio: "A passionate software developer with over X years of experience in building web systems and mobile apps. I founded Kenton Software to provide integrated tech solutions that help businesses grow.",
+      contactMe: "Contact Me Directly",
+    },
+    // ✅ صفحة تطبيقات الموبايل الجديدة
+    mobileApps: {
+      title: "Mobile Apps",
+      heroTitle: "We Build Mobile Apps Ahead of Their Time",
+      heroDesc: "We develop high-performance iOS and Android applications and publish them to Google Play and the App Store on your behalf.",
+      requestBtn: "Request Your App Now",
+      featuresTitle: "What We Offer in Mobile Apps?",
+      f1Title: "iOS & Android Apps",
+      f1Desc: "Using cutting-edge technologies like React Native and Flutter to ensure fast performance and excellent UX.",
+      f2Title: "App Store Publishing",
+      f2Desc: "We handle the entire process of publishing your app on Google Play and App Store and passing all approval guidelines.",
+      f3Title: "Maintenance & Support",
+      f3Desc: "Continuous monitoring and updates to keep your app compatible with the latest OS versions.",
+      whatsappMsg: "Hello, I want to request a mobile app development service",
     },
     tomoPage: {
       title: "ToMo System",
