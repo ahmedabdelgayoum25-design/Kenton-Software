@@ -40,7 +40,7 @@ export function ProductsSection() {
               <h3 className="text-xl font-bold mb-2 text-textMain">{product.title}</h3>
               <p className="text-textMuted mb-4">{product.description}</p>
               <Link href={product.path} className="text-primary font-medium hover:underline flex items-center justify-center gap-1">
-                {t.products.readMore} <ArrowRight size={16} className={lang === 'ar' ? 'rotate-180' : ''} />
+                {t.products.readMore} <ArrowRight size={16} className={lang === "ar" ? "rotate-180" : ""} />
               </Link>
             </motion.div>
           ))}

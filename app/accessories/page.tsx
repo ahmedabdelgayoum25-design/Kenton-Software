@@ -1,126 +1,91 @@
 "use client";
-import { motion } from "framer-motion";
-import { Laptop, Smartphone, Headphones, Package, ArrowRight, Sparkles } from "lucide-react";
+import { useEffect, useState } from "react";
 import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
-import { useEffect, useState } from "react";
 import { BackButton } from "@/components/BackButton";
+import { BellRing, Truck } from "lucide-react";
+import { motion } from "framer-motion";
 
 export default function AccessoriesPage() {
   const [mounted, setMounted] = useState(false);
   const { lang } = useLangStore();
-  
-  useEffect(() => { setMounted(true); }, []);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   if (!mounted) return null;
 
-  const t = translations[lang];
-  const isRtl = lang === "ar";
-
-  const accessories = [
-    {
-      id: "laptop",
-      title: isRtl ? "إكسسوارات اللابتوب" : "Laptop Accessories",
-      desc: isRtl 
-        ? "شواحن، حقائب، فأرات، لوحات مفاتيح، قواعد تبريد، وكل ما يحتاجه اللابتوب."
-        : "Chargers, bags, mice, keyboards, cooling pads, and everything your laptop needs.",
-      icon: <Laptop size={36} />,
-      color: "text-cyan-400",
-      bg: "bg-cyan-500/15",
-      border: "border-cyan-500/20"
-    },
-    {
-      id: "phone",
-      title: isRtl ? "إكسسوارات الهواتف" : "Phone Accessories",
-      desc: isRtl 
-        ? "شواحن سريعة، حافظات، واقيات شاشة، سماعات أذن، وكل ما يحتاجه هاتفك."
-        : "Fast chargers, cases, screen protectors, earphones, and everything for your phone.",
-      icon: <Smartphone size={36} />,
-      color: "text-pink-400",
-      bg: "bg-pink-500/15",
-      border: "border-pink-500/20"
-    },
-    {
-      id: "other",
-      title: isRtl ? "إلكترونيات أخرى" : "Other Electronics",
-      desc: isRtl 
-        ? "سماعات بلوتوث، ساعات ذكية، أجهزة قابلة للارتداء، ومنتجات مختارة بعناية."
-        : "Bluetooth headphones, smartwatches, wearable devices, and carefully selected products.",
-      icon: <Headphones size={36} />,
-      color: "text-yellow-400",
-      bg: "bg-yellow-500/15",
-      border: "border-yellow-500/20"
-    },
-  ];
+  const t = translations[lang].accessories;
+  const whatsappNumber = "250796581584";
+  const notifyMsg =
+    lang === "ar"
+      ? "مرحباً، أريد أن أعلمني عند توفر الإكسسوارات التقنية في Kenton Software"
+      : "Hello, please notify me when the tech accessories are available at Kenton Software";
 
   return (
-    <main className="min-h-screen bg-background text-textMain pt-20">
-      <div className="max-w-7xl mx-auto px-4 pt-8 pb-20">
+    <main className="min-h-screen bg-background text-textMain pt-28 pb-20">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackButton />
 
-        <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-1.5 rounded-full text-sm font-medium mb-6">
-            <Sparkles size={16} />
-            {isRtl ? "قريباً جداً" : "Coming Very Soon"}
-          </div>
+        <div className="text-center mt-10 mb-14">
+          <span className="inline-block px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase border border-primary/40 bg-primary/10 text-primary mb-4">
+            {t.comingSoon}
+          </span>
           <h1 className="text-4xl md:text-5xl font-black mb-4">
-            {isRtl ? "الإكسسوارات والإلكترونيات" : "Accessories & Electronics"}
+            {t.title}
           </h1>
           <p className="text-xl text-textMuted max-w-2xl mx-auto">
-            {isRtl 
-              ? "منتجات مختارة بعناية ومستوردة مباشرة من الصين بأعلى جودة."
-              : "Carefully selected products imported directly from China with high quality."}
+            {t.subtitle}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          {accessories.map((item, index) => (
-            <motion.div
-              key={item.id}
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.12 }}
-              className={`card group relative overflow-hidden border ${item.border}`}
-            >
-              <div className={`w-20 h-20 rounded-2xl ${item.bg} ${item.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                {item.icon}
-              </div>
-              <h3 className="text-2xl font-bold mb-3 text-textMain">{item.title}</h3>
-              <p className="text-textMuted mb-8 leading-relaxed">{item.desc}</p>
-              
-              <div className="mt-auto">
-                <button 
-                  disabled 
-                  className="w-full py-3 rounded-xl border border-white/10 text-textMuted text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2"
-                >
-                  <Package size={16} />
-                  {isRtl ? "قريباً..." : "Coming Soon..."}
-                </button>
-              </div>
-            </motion.div>
-          ))}
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="card max-w-3xl mx-auto text-center relative overflow-hidden p-10 md:p-14 border-primary/30"
+        >
+          <div className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary/10 border border-primary/30 flex items-center justify-center text-primary">
+            <Truck size={38} />
+          </div>
 
-        <div className="rounded-3xl border border-primary/20 bg-gradient-to-br from-primary/5 to-transparent p-10 text-center">
-          <h3 className="text-2xl font-bold mb-3">
-            {isRtl ? "هل تريد معرفة متى تتوفر المنتجات؟" : "Want to know when products are available?"}
-          </h3>
-          <p className="text-textMuted mb-6 max-w-lg mx-auto">
-            {isRtl 
-              ? "تواصل معنا عبر واتساب وسنخبرك فور توفر أي منتج."
-              : "Contact us on WhatsApp and we will notify you as soon as any product is available."}
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">
+            {lang === "ar"
+              ? "البضاعة في الطريق إلينا"
+              : "Shipment is on the way"}
+          </h2>
+
+          <p className="text-textMuted text-lg max-w-xl mx-auto mb-8 leading-relaxed">
+            {t.desc}
           </p>
+
+          <div className="max-w-md mx-auto mb-8">
+            <div className="flex justify-between text-xs text-textMuted mb-2">
+              <span>{lang === "ar" ? "جاري التجهيز والشحن" : "Preparing & Shipping"}</span>
+              <span className="text-primary font-bold">85%</span>
+            </div>
+            <div className="h-2.5 w-full bg-background rounded-full overflow-hidden border border-[var(--border)]">
+              <div
+                className="h-full rounded-full transition-all"
+                style={{
+                  width: "85%",
+                  background: "var(--gradient-primary)",
+                }}
+              />
+            </div>
+          </div>
+
           <a
-            href={`https://wa.me/250796581584?text=${encodeURIComponent(
-              isRtl ? "مرحباً، أريد معرفة متى تتوفر الإكسسوارات والإلكترونيات" : "Hello, I want to know when accessories and electronics will be available"
-            )}`}
+            href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(notifyMsg)}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-whatsapp inline-flex items-center gap-2 px-8 py-3.5 rounded-xl font-bold"
+            className="btn-primary inline-flex items-center gap-3 px-8 py-4"
           >
-            {isRtl ? "تواصل معنا" : "Contact Us"}
-            <ArrowRight size={18} className={isRtl ? "rotate-180" : ""} />
+            <BellRing size={20} />
+            {t.notifyMe}
           </a>
-        </div>
+        </motion.div>
       </div>
     </main>
   );

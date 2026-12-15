@@ -5,26 +5,35 @@
 @tailwind utilities;
 
 :root {
-  --background: #0a0a0a;
-  --surface: #171717;
-  --surface-light: #262626;
-  --primary: #10b981;
-  --primary-hover: #059669;
+  --background: #08080a;
+  --surface: #121216;
+  --surface-light: #1c1c22;
+  --primary: #d4af37;
+  --primary-hover: #f3d26f;
+  --accent-light: #fae29c;
   --text-main: #ffffff;
-  --text-muted: #a3a3a3;
-  --border: rgba(255, 255, 255, 0.1);
-  --glow: 0 0 20px rgba(16, 185, 129, 0.3);
+  --text-muted: #a8a8b3;
+  --border: rgba(212, 175, 55, 0.25);
+  --glow: 0 0 25px rgba(212, 175, 55, 0.35);
+  --gradient-primary: linear-gradient(135deg, #fae29c 0%, #d4af37 50%, #997a15 100%);
 }
 
 body {
   background-color: var(--background);
   color: var(--text-main);
   font-family: 'Inter', sans-serif;
-  transition: background-color 0.3s, color 0.3s;
+  transition: background-color 0.35s ease, color 0.35s ease;
+  overflow-x: hidden;
 }
 
 html[dir="rtl"] body {
   font-family: 'Cairo', sans-serif;
+}
+
+.gold-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .btn-primary {
@@ -36,16 +45,16 @@ html[dir="rtl"] body {
   border-radius: 0.75rem;
   font-weight: 700;
   transition: all 0.3s ease;
-  background-color: var(--primary);
-  color: #000;
+  background: var(--gradient-primary);
+  color: #08080a;
   box-shadow: var(--glow);
   cursor: pointer;
   border: none;
 }
 
 .btn-primary:hover {
-  background-color: var(--primary-hover);
   transform: translateY(-2px);
+  filter: brightness(1.08);
 }
 
 .btn-secondary {
@@ -64,7 +73,8 @@ html[dir="rtl"] body {
 }
 
 .btn-secondary:hover {
-  background-color: rgba(16, 185, 129, 0.1);
+  background-color: rgba(212, 175, 55, 0.1);
+  box-shadow: var(--glow);
 }
 
 .btn-whatsapp {

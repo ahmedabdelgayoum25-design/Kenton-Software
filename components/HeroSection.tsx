@@ -10,20 +10,21 @@ export function HeroSection() {
   const t = translations[lang];
 
   return (
-    <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col items-center text-center">
+    <section className="relative pt-36 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col items-center text-center overflow-hidden">
+      <div className="absolute top-24 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-primary/15 rounded-full blur-[130px] pointer-events-none" />
+
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className="space-y-6 max-w-3xl"
+        className="space-y-6 max-w-3xl relative z-10"
       >
-        {/* ✅ الشارة الخضراء */}
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-4">
-          <MonitorSmartphone size={14} />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-primary text-sm font-medium mb-2">
+          <MonitorSmartphone size={15} />
           {t.home.badge}
         </div>
 
-        <h1 className="text-5xl md:text-6xl font-bold text-textMain mb-6 leading-tight">
+        <h1 className="text-5xl md:text-6xl font-extrabold text-textMain mb-6 leading-tight">
           {t.home.heroTitle}
         </h1>
 
@@ -33,7 +34,8 @@ export function HeroSection() {
 
         <div className="flex flex-wrap justify-center gap-4 pt-4">
           <Link href="/products" className="btn-primary">
-            {t.home.exploreProducts} <ArrowRight size={20} className={lang === 'ar' ? 'rotate-180' : ''} />
+            {t.home.exploreProducts}{" "}
+            <ArrowRight size={20} className={lang === "ar" ? "rotate-180" : ""} />
           </Link>
           <Link href="/services" className="btn-secondary">
             {t.home.exploreServices}

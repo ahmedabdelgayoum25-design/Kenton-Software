@@ -13,7 +13,7 @@ export default function ProductsPage() {
   const [isPopupOpen, setIsPopupOpen] = useState(false);
   const [activeFilter, setActiveFilter] = useState("all");
   const { lang } = useLangStore();
-  
+
   useEffect(() => { setMounted(true); }, []);
   if (!mounted) return null;
 
@@ -21,10 +21,10 @@ export default function ProductsPage() {
   const isRtl = lang === "ar";
 
   const systems = [
-    { id: "tomo", name: "ToMo System", desc: t.tomoPage?.subtitle || "Comprehensive Clinic Management", icon: <Stethoscope size={32} />, href: "/products/tomo", color: "text-blue-500", bg: "bg-blue-500/10", category: "medical" },
-    { id: "matrix", name: "mAtReX System", desc: t.matrixPage?.subtitle || "Integrated Pharmacy Management", icon: <Store size={32} />, href: "/products/matrix", color: "text-orange-500", bg: "bg-orange-500/10", category: "medical" },
-    { id: "kuma", name: "Kuma System", desc: t.kumaPage?.subtitle || "Integrated Store Management", icon: <Store size={32} />, href: "/products/kuma", color: "text-green-500", bg: "bg-green-500/10", category: "retail" },
-    { id: "zebra", name: "ZeBrA System", desc: t.zebraPage?.subtitle || "Comprehensive School Management", icon: <BookOpen size={32} />, href: "/products/zebra", color: "text-purple-500", bg: "bg-purple-500/10", category: "education" },
+    { id: "tomo", name: "ToMo System", desc: t.tomoPage?.subtitle || "Comprehensive Clinic Management", icon: <Stethoscope size={32} />, href: "/products/tomo", color: "text-amber-400", bg: "bg-amber-400/10", category: "medical" },
+    { id: "matrix", name: "mAtReX System", desc: t.matrixPage?.subtitle || "Integrated Pharmacy Management", icon: <Store size={32} />, href: "/products/matrix", color: "text-orange-400", bg: "bg-orange-400/10", category: "medical" },
+    { id: "kuma", name: "Kuma System", desc: t.kumaPage?.subtitle || "Integrated Store Management", icon: <Store size={32} />, href: "/products/kuma", color: "text-yellow-400", bg: "bg-yellow-400/10", category: "retail" },
+    { id: "zebra", name: "ZeBrA System", desc: t.zebraPage?.subtitle || "Comprehensive School Management", icon: <BookOpen size={32} />, href: "/products/zebra", color: "text-primary", bg: "bg-primary/10", category: "education" },
   ];
 
   const filters = [
@@ -40,7 +40,7 @@ export default function ProductsPage() {
     <main className="min-h-screen bg-background text-textMain pt-20">
       <div className="max-w-7xl mx-auto px-4 pt-8 pb-20">
         <BackButton />
-        
+
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-black mb-4">{t.products?.title || "Our Products & Services"}</h1>
           <p className="text-xl text-textMuted">{t.products?.subtitle || "Browse our collection of professional systems."}</p>
@@ -52,7 +52,9 @@ export default function ProductsPage() {
               key={filter.id}
               onClick={() => setActiveFilter(filter.id)}
               className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all flex items-center gap-2 ${
-                activeFilter === filter.id ? "bg-primary text-black" : "bg-surface border border-white/10 text-textMuted hover:border-primary/50"
+                activeFilter === filter.id
+                  ? "bg-primary text-black shadow-lg"
+                  : "bg-surface border border-[var(--border)] text-textMuted hover:border-primary/60"
               }`}
             >
               {filter.id === "all" && <Filter size={16} />}
@@ -60,7 +62,7 @@ export default function ProductsPage() {
             </button>
           ))}
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 pb-16">
           {filteredSystems.map((product, index) => (
             <motion.div key={product.id} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: index * 0.08 }} className="card group">
@@ -74,7 +76,6 @@ export default function ProductsPage() {
           ))}
         </div>
 
-        {/* ===== Custom System Request Section ===== */}
         <div className="relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/10 via-surface to-background p-8 md:p-12 mb-12 text-center">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-primary/20 via-transparent to-transparent opacity-50"></div>
           <div className="relative z-10">

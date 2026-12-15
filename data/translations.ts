@@ -6,8 +6,7 @@ export const translations = {
       products: "المنتجات",
       accessories: "الإكسسوارات",
       mobileApps: "تطبيقات الموبايل",
-      services: "برامج وصيانة السوفت وير", // سنبقي الاسم كما هو أو يمكنك تغييره لـ "الخدمات"
-      hardware: "صيانة الهاردوير", // ✅ رابط جديد
+      services: "برامج وصيانة السوفت وير",
       contact: "تواصل معنا",
     },
     welcome: {
@@ -54,15 +53,20 @@ export const translations = {
     accessories: {
       title: "الإكسسوارات والأجهزة الإلكترونية",
       subtitle: "منتجات مختارة بعناية من الصين مباشرة.",
-      desc: "نوفر لك تشكيلة واسعة من الإكسسوارات عالية الجودة والأجهزة الإلكترونية التي تناسب احتياجاتك اليومية.",
+      desc: "نعمل حالياً على تجهيز تشكيلة مميزة من الإكسسوارات التقنية الأصلية القادمة خصيصاً من الصين. سيتم الإعلان عن توفرها قريباً جداً.",
       laptop: "إكسسوارات اللابتوب",
       laptopDesc: "شواحن، حقائب، ماوس، كيبورد، وكل ما يلزم لابتوبك.",
       phone: "إكسسوارات الهاتف",
       phoneDesc: "شواحن سريعة، كفرات، حماية شاشة، سماعات، وكل ما يخص هاتفك.",
       other: "أجهزة إلكترونية أخرى",
       otherDesc: "سماعات بلوتوث، ساعات ذكية، وأجهزة أخرى مختارة بعناية.",
-      comingSoon: "قريباً...",
+      comingSoon: "قريباً جداً",
       notifyMe: "أعلمني عند التوفر",
+      shopTitle: "منتجاتنا من الصين",
+      shopDesc: "نوفر لك منتجات عالية الجودة وأسعار مناسبة. جميع المنتجات أصلية ومختارة بعناية.",
+      orderViaWhatsApp: "اطلب عبر واتساب",
+      colors: "الألوان المتاحة",
+      viewProduct: "عرض المنتج",
     },
     services: {
       title: "خدمات البرمجيات",
@@ -77,24 +81,6 @@ export const translations = {
       maintenanceDesc: "تنظيف الملفات المؤقتة، تحسين سرعة الجهاز، وإزالة الفيروسات.",
       orderService: "اطلب الخدمة",
     },
-    // ✅ قسم الهاردوير الجديد
-    hardware: {
-      title: "صيانة الهاردوير",
-      subtitle: "خدمات صيانة وإصلاح شاملة للكمبيوترات والأجهزة.",
-      screenRepair: "إصلاح الشاشات المكسورة",
-      screenRepairDesc: "استبدال شاشات اللابتوب والكمبيوتر بأخرى أصلية وعالية الجودة.",
-      batteryRepair: "استبدال البطاريات",
-      batteryRepairDesc: "توفير بطاريات أصلية لجميع أنواع اللابتوبات لضمان عمر أطول.",
-      keyboardRepair: "إصلاح الكيبورد والماوس",
-      keyboardRepairDesc: "إصلاح أو استبدال لوحات المفاتيح وأجهزة التأشير التالفة.",
-      motherboardRepair: "إصلاح اللوحات الأم",
-      motherboardRepairDesc: "فحص وإصلاح الأعطال المعقدة في اللوحات الإلكترونية.",
-      cleaning: "تنظيف الأجهزة من الداخل",
-      cleaningDesc: "إزالة الغبار وتغيير المعجون الحراري لتحسين الأداء ومنع الحرارة.",
-      upgrades: "ترقية الأجهزة (Hardware Upgrades)",
-      upgradesDesc: "تركيب رامات إضافية، أقراص SSD، أو كروت شاشة لتحسين سرعة جهازك.",
-      orderService: "اطلب الخدمة الآن",
-    },
     aboutPage: {
       title: "من نحن",
       desc: "Kenton Software هي شركة رائدة في تطوير البرمجيات، متخصصة في بناء أنظمة إدارة متكاملة للمؤسسات الصغيرة والمتوسطة. نحن نؤمن بأن التكنولوجيا يجب أن تكون بسيطة، سريعة، وآمنة.",
@@ -102,12 +88,6 @@ export const translations = {
       missionDesc: "تمكين الشركات من خلال حلول برمجية مبتكرة تسهل العمليات اليومية وتزيد من الكفاءة.",
       vision: "رؤيتنا",
       visionDesc: "أن نكون الخيار الأول للشركات في رواندا وأفريقيا في مجال الأنظمة الإدارية المتكاملة.",
-    },
-    founder: {
-      title: "تعرف على المؤسس",
-      name: "Ahmed Azrag",
-      bio: "مطور برمجيات شغوف بخبرة تتجاوز 3 سنوات في بناء أنظمة الويب وتطبيقات الموبايل. أسست Kenton Software لتقديم حلول تقنية متكاملة تساعد الشركات على النمو.",
-      contactMe: "تواصل معي مباشرة",
     },
     mobileApps: {
       title: "تطبيقات الموبايل",
@@ -240,7 +220,7 @@ export const translations = {
     footer: {
       rights: "جميع الحقوق محفوظة Kenton Software",
       email: "kentonsoftware@gmail.com",
-      phone: "+250 796 581 584", // ✅ تم تحديث رمز الدولة لرواندا
+      phone: "+250 796 581 584",
       address: "Kigali, Rwanda",
       quickLinks: "روابط سريعة",
       contactUs: "تواصل معنا",
@@ -277,7 +257,6 @@ export const translations = {
       accessories: "Accessories",
       mobileApps: "Mobile Apps",
       services: "Software & Maintenance",
-      hardware: "Hardware Repair", // ✅ رابط جديد
       contact: "Contact",
     },
     welcome: {
@@ -324,15 +303,20 @@ export const translations = {
     accessories: {
       title: "Accessories & Electronics",
       subtitle: "Carefully selected products directly from China.",
-      desc: "We offer a wide range of high-quality accessories and electronics that suit your daily needs.",
+      desc: "We are currently preparing a special collection of original tech accessories coming directly from China. Availability will be announced very soon.",
       laptop: "Laptop Accessories",
       laptopDesc: "Chargers, bags, mice, keyboards, and everything your laptop needs.",
       phone: "Phone Accessories",
       phoneDesc: "Fast chargers, cases, screen protectors, earphones, and everything for your phone.",
       other: "Other Electronics",
       otherDesc: "Bluetooth headphones, smartwatches, and other carefully selected devices.",
-      comingSoon: "Coming Soon...",
+      comingSoon: "Coming Very Soon",
       notifyMe: "Notify Me When Available",
+      shopTitle: "Our Products from China",
+      shopDesc: "We offer high-quality products at affordable prices. All products are original and carefully selected.",
+      orderViaWhatsApp: "Order via WhatsApp",
+      colors: "Available Colors",
+      viewProduct: "View Product",
     },
     services: {
       title: "Software Services",
@@ -347,24 +331,6 @@ export const translations = {
       maintenanceDesc: "Clean temp files, optimize PC speed, and remove viruses.",
       orderService: "Order Service",
     },
-    // ✅ قسم الهاردوير الجديد
-    hardware: {
-      title: "Hardware Repair",
-      subtitle: "Comprehensive repair and maintenance services for computers and devices.",
-      screenRepair: "Screen Replacement",
-      screenRepairDesc: "Replacing laptop and computer screens with original, high-quality ones.",
-      batteryRepair: "Battery Replacement",
-      batteryRepairDesc: "Providing original batteries for all laptop types to ensure longer life.",
-      keyboardRepair: "Keyboard & Mouse Repair",
-      keyboardRepairDesc: "Repairing or replacing damaged keyboards and pointing devices.",
-      motherboardRepair: "Motherboard Repair",
-      motherboardRepairDesc: "Diagnosing and repairing complex electronic board faults.",
-      cleaning: "Internal Cleaning",
-      cleaningDesc: "Removing dust and changing thermal paste to improve performance and prevent overheating.",
-      upgrades: "Hardware Upgrades",
-      upgradesDesc: "Installing additional RAM, SSDs, or graphics cards to boost your device's speed.",
-      orderService: "Order Service Now",
-    },
     aboutPage: {
       title: "About Us",
       desc: "Kenton Software is a leading software development company, specializing in building integrated management systems for small and medium enterprises. We believe technology should be simple, fast, and secure.",
@@ -372,12 +338,6 @@ export const translations = {
       missionDesc: "Empowering businesses through innovative software solutions that simplify daily operations and increase efficiency.",
       vision: "Our Vision",
       visionDesc: "To be the first choice for businesses in Rwanda and Africa for integrated management systems.",
-    },
-    founder: {
-      title: "Meet the Founder",
-      name: "Ahmed Azrag",
-      bio: "A passionate software developer with over 3 years of experience in building web systems and mobile apps. I founded Kenton Software to provide integrated tech solutions that help businesses grow.",
-      contactMe: "Contact Me Directly",
     },
     mobileApps: {
       title: "Mobile Apps",
@@ -510,7 +470,7 @@ export const translations = {
     footer: {
       rights: "All rights reserved Kenton Software",
       email: "kentonsoftware@gmail.com",
-      phone: "+250 796 581 584", // ✅ Updated to Rwanda code
+      phone: "+250 796 581 584",
       address: "Kigali, Rwanda",
       quickLinks: "Quick Links",
       contactUs: "Contact Us",

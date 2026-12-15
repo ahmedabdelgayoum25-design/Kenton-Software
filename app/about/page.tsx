@@ -3,9 +3,8 @@ import { motion } from "framer-motion";
 import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
 import { useEffect, useState } from "react";
-import { Target, Eye, Linkedin, Github, Mail, MessageCircle } from "lucide-react"; 
+import { Target, Eye } from "lucide-react";
 import { BackButton } from "@/components/BackButton";
-import Image from "next/image";
 
 export default function AboutPage() {
   const [mounted, setMounted] = useState(false);
@@ -40,69 +39,6 @@ export default function AboutPage() {
               </div>
               <h3 className="text-2xl font-bold mb-4">{t.aboutPage.vision}</h3>
               <p className="text-textMuted">{t.aboutPage.visionDesc}</p>
-            </div>
-          </div>
-        </section>
-
-        {/* قسم البروفايل */}
-        <section className="py-20 bg-surface rounded-2xl border border-white/10 my-10">
-          <div className="flex flex-col md:flex-row items-center gap-10 p-8 md:p-12">
-            
-            <div className="w-40 h-40 md:w-56 md:h-56 relative rounded-full overflow-hidden border-4 border-primary shrink-0 shadow-2xl bg-background flex items-center justify-center">
-              <Image
-                src="/founder.jpg"
-                alt="Founder Profile"
-                width={224}
-                height={224}
-                className="object-cover w-full h-full"
-                priority
-              />
-            </div>
-            
-            <div className="text-center md:text-right rtl:text-right ltr:md:text-left flex-1">
-              <h2 className="text-3xl font-bold mb-2">{t.founder.title}</h2>
-              <h3 className="text-xl text-primary font-semibold mb-4">{t.founder.name}</h3>
-              <p className="text-textMuted leading-relaxed mb-6">
-                {t.founder.bio}
-              </p>
-              
-              <div className="flex justify-center md:justify-start gap-4">
-                {/* ✅ تم تحديث رقم الواتساب إلى رواندا */}
-                <a 
-                  href="https://wa.me/250796581584" 
-                  target="_blank" 
-                  rel="noreferrer" 
-                  className="p-3 bg-background rounded-full border border-white/10 hover:border-green-500 hover:text-green-500 transition-colors" 
-                  title="WhatsApp"
-                >
-                  <MessageCircle size={20} />
-                </a>
-                <a 
-                  href="mailto:kentonsoftware@gmail.com" 
-                  className="p-3 bg-background rounded-full border border-white/10 hover:border-primary hover:text-primary transition-colors" 
-                  title="Email"
-                >
-                  <Mail size={20} />
-                </a>
-                <a 
-                  href="https://www.linkedin.com/in/ahmed-azrag" 
-                  target="_blank" 
-                  rel="noreferrer" 
-                  className="p-3 bg-background rounded-full border border-white/10 hover:border-primary hover:text-primary transition-colors" 
-                  title="LinkedIn"
-                >
-                  <Linkedin size={20} />
-                </a>
-                <a 
-                  href="https://github.com/ahmedazrag" 
-                  target="_blank" 
-                  rel="noreferrer" 
-                  className="p-3 bg-background rounded-full border border-white/10 hover:border-primary hover:text-primary transition-colors" 
-                  title="GitHub"
-                >
-                  <Github size={20} />
-                </a>
-              </div>
             </div>
           </div>
         </section>
