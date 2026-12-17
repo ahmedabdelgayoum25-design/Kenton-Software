@@ -12,6 +12,16 @@ export const metadata: Metadata = {
   title: "Kenton Software | Integrated Software Solutions",
   description: "Kenton Software provides professional, fast, and secure desktop applications.",
   alternates: { canonical: "https://www.kentonsoftware.com" },
+  icons: {
+    icon: [
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: [
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+    shortcut: "/icon.png",
+  },
   openGraph: {
     title: "Kenton Software | Integrated Software Solutions",
     description: "Kenton Software provides professional, fast, and secure desktop applications.",
@@ -19,11 +29,20 @@ export const metadata: Metadata = {
     siteName: "Kenton Software",
     locale: "ar_AR",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Kenton Software",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Kenton Software | Integrated Software Solutions",
     description: "Kenton Software provides professional, fast, and secure desktop applications.",
+    images: ["/opengraph-image.png"],
   },
 };
 
