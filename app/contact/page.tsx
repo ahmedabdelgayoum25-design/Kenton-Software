@@ -1,20 +1,13 @@
 "use client";
 import { motion } from "framer-motion";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
-import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
-import { useEffect, useState } from "react";
 import { BackButton } from "@/components/BackButton";
 
 export default function ContactPage() {
-  const [mounted, setMounted] = useState(false);
-  const { lang } = useLangStore();
-  useEffect(() => { setMounted(true); }, []);
-  if (!mounted) return null;
-
-  const t = translations[lang];
+  const t = translations;
   const whatsappNumber = "250796581584";
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(lang === 'ar' ? "مرحباً، أريد الاستفسار عن خدماتكم" : "Hello, I want to inquire about your services")}`;
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hello, I want to inquire about your services")}`;
 
   return (
     <main className="min-h-screen bg-background text-textMain pt-20">
@@ -43,8 +36,7 @@ export default function ContactPage() {
         </div>
         <div className="text-center pb-20">
           <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="btn-whatsapp inline-flex">
-            <Send size={20} />
-            {lang === 'ar' ? "تواصل عبر الواتساب" : "Contact via WhatsApp"}
+            <Send size={20} /> Contact via WhatsApp
           </a>
         </div>
       </div>

@@ -1,24 +1,21 @@
-"use client";
 import Link from "next/link";
-import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 export function Footer() {
-  const { lang } = useLangStore();
-  const t = translations[lang];
+  const t = translations;
 
   return (
-    <footer className="bg-surface border-t border-white/10 pt-16 pb-8">
+    <footer className="bg-surface border-t border-white/5 pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-2 space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <span className="text-3xl font-black text-primary">Kenton</span>
+              <span className="text-3xl font-black gold-text">Kenton</span>
               <span className="text-2xl font-bold text-textMain">Software</span>
             </Link>
-            <p className="text-textMuted max-w-sm">
-              {lang === 'ar' ? "نقدم حلولاً برمجية متكاملة واحترافية لإدارة الأعمال. نركز على الجودة، السرعة، والأمان." : "We provide integrated and professional software solutions for business management."}
+            <p className="text-textMuted max-w-sm leading-relaxed">
+              We provide integrated and professional software solutions for business management. Focused on quality, speed, and security.
             </p>
           </div>
           <div>
@@ -35,7 +32,6 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-textMuted">
                 <Mail size={16} />
-                {/* ✅ زر البريد الإلكتروني يوجه مباشرة */}
                 <a href={`mailto:${t.footer.email}`} className="hover:text-primary transition-colors">{t.footer.email}</a>
               </li>
               <li className="flex items-center gap-2 text-textMuted">
@@ -49,7 +45,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-white/10 pt-8 text-center">
+        <div className="border-t border-white/5 pt-8 text-center">
           <p className="text-textMuted text-sm">&copy; {t.footer.rights}</p>
         </div>
       </div>

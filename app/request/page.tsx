@@ -1,23 +1,16 @@
 "use client";
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
-import { useState, useEffect } from "react";
-import { useLangStore } from "@/store/langStore";
+import { useState } from "react";
 import { translations } from "@/data/translations";
 import { useRouter } from "next/navigation";
 import { BackButton } from "@/components/BackButton";
 
 export default function RequestPage() {
-  const [mounted, setMounted] = useState(false);
-  const { lang } = useLangStore();
+  const t = translations;
   const [formData, setFormData] = useState({ name: "", email: "", phone: "", message: "" });
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const router = useRouter();
-
-  useEffect(() => { setMounted(true); }, []);
-  if (!mounted) return null;
-
-  const t = translations[lang];
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

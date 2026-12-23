@@ -1,3 +1,4 @@
+// tailwind.config.ts
 import type { Config } from "tailwindcss";
 
 const config: Config = {
@@ -18,7 +19,8 @@ const config: Config = {
         textMuted: "var(--text-muted)",
       },
       fontFamily: {
-        sans: ["var(--font-inter)"],
+        sans: ["var(--font-inter)", "sans-serif"],
+        display: ["var(--font-jakarta)", "sans-serif"],
       },
     },
   },

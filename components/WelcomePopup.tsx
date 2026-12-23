@@ -2,33 +2,21 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
-import { useLangStore } from "@/store/langStore";
 
 export default function WelcomePopup() {
   const [isVisible, setIsVisible] = useState(false);
   const [greeting, setGreeting] = useState("");
-  const { lang } = useLangStore();
 
   useEffect(() => {
     const hour = new Date().getHours();
-    const isRtl = lang === 'ar';
-
-    if (hour >= 5 && hour < 12) {
-      setGreeting(isRtl ? "صباح الخير!" : "Good Morning!");
-    } else if (hour >= 12 && hour < 17) {
-      setGreeting(isRtl ? "نهارك سعيد!" : "Good Afternoon!");
-    } else {
-      setGreeting(isRtl ? "مساء الخير!" : "Good Evening!");
-    }
+    if (hour >= 5 && hour < 12) setGreeting("Good Morning!");
+    else if (hour >= 12 && hour < 17) setGreeting("Good Afternoon!");
+    else setGreeting("Good Evening!");
 
     const showTimer = setTimeout(() => setIsVisible(true), 1000);
     const hideTimer = setTimeout(() => setIsVisible(false), 5000);
-
-    return () => {
-      clearTimeout(showTimer);
-      clearTimeout(hideTimer);
-    };
-  }, [lang]);
+    return () => { clearTimeout(showTimer); clearTimeout(hideTimer); };
+  }, []);
 
   return (
     <AnimatePresence>
@@ -47,7 +35,6 @@ export default function WelcomePopup() {
             >
               <X size={16} />
             </button>
-
             <div className="flex items-center gap-3">
               <motion.div
                 animate={{ y: [0, -5, 0] }}
@@ -56,13 +43,9 @@ export default function WelcomePopup() {
               >
                 😺
               </motion.div>
-              
               <div className="flex-1">
                 <h2 className="text-sm font-bold text-white leading-tight">{greeting}</h2>
-                {/* ✅ الرسالة الترحيبية الكاملة */}
-                <p className="text-[11px] text-gray-400">
-                  {lang === 'ar' ? "مرحباً بك في Kenton Software" : "Welcome to Kenton Software"}
-                </p>
+                <p className="text-[11px] text-gray-400">Welcome to Kenton Software</p>
               </div>
             </div>
           </div>

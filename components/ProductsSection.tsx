@@ -2,12 +2,10 @@
 import { motion } from "framer-motion";
 import { Pill, BookOpen, Store, Stethoscope, ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
 
 export function ProductsSection() {
-  const { lang } = useLangStore();
-  const t = translations[lang];
+  const t = translations;
 
   const products = [
     { id: 1, title: t.products.tomoTitle, description: t.products.tomoDesc, icon: <Stethoscope size={28} className="text-primary" />, path: "/products/tomo" },
@@ -17,13 +15,12 @@ export function ProductsSection() {
   ];
 
   return (
-    <section className="py-20 bg-surface-light">
+    <section className="py-24 bg-surface-light/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold mb-4 text-textMain">{t.products.title}</h2>
+          <h2 className="text-4xl font-bold mb-4 text-textMain tracking-tight">{t.products.title}</h2>
           <p className="text-xl text-textMuted">{t.products.subtitle}</p>
         </div>
-
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((product, index) => (
             <motion.div
@@ -32,15 +29,15 @@ export function ProductsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="card text-center"
+              className="card text-center group"
             >
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
                 {product.icon}
               </div>
               <h3 className="text-xl font-bold mb-2 text-textMain">{product.title}</h3>
-              <p className="text-textMuted mb-4">{product.description}</p>
+              <p className="text-textMuted mb-5 text-sm leading-relaxed">{product.description}</p>
               <Link href={product.path} className="text-primary font-medium hover:underline flex items-center justify-center gap-1">
-                {t.products.readMore} <ArrowRight size={16} className={lang === "ar" ? "rotate-180" : ""} />
+                {t.products.readMore} <ArrowRight size={16} />
               </Link>
             </motion.div>
           ))}

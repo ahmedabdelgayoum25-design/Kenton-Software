@@ -1,18 +1,11 @@
 "use client";
 import { motion } from "framer-motion";
-import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
-import { useEffect, useState } from "react";
 import { Target, Eye } from "lucide-react";
 import { BackButton } from "@/components/BackButton";
 
 export default function AboutPage() {
-  const [mounted, setMounted] = useState(false);
-  const { lang } = useLangStore();
-  useEffect(() => { setMounted(true); }, []);
-  if (!mounted) return null;
-
-  const t = translations[lang];
+  const t = translations;
 
   return (
     <main className="min-h-screen bg-background text-textMain pt-20">

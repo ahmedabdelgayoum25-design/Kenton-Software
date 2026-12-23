@@ -1,21 +1,14 @@
 "use client";
 import { motion } from "framer-motion";
 import { Stethoscope, Users, Calendar, FileText, BarChart3, ShieldCheck, WifiOff, MessageCircle } from "lucide-react";
-import { useState, useEffect } from "react";
-import { useLangStore } from "@/store/langStore";
 import { translations } from "@/data/translations";
 import { GuaranteeBadge } from "@/components/GuaranteeBadge";
 import { BackButton } from "@/components/BackButton";
 
 export default function ToMoPage() {
-  const [mounted, setMounted] = useState(false);
-  const { lang } = useLangStore();
-  useEffect(() => { setMounted(true); }, []);
-  if (!mounted) return null;
-
-  const t = translations[lang];
+  const t = translations;
   const whatsappNumber = "250796581584";
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(lang === 'ar' ? "مرحباً، أريد طلب نظام ToMo" : "Hello, I want to order ToMo System")}`;
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hello, I want to order ToMo System")}`;
 
   const features = [
     { icon: <Users size={24} />, title: t.tomoPage.f1Title, desc: t.tomoPage.f1Desc },
@@ -45,7 +38,7 @@ export default function ToMoPage() {
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 50 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="flex-1 bg-surface p-4 rounded-3xl border border-primary/30 shadow-2xl relative">
               <div className="aspect-video bg-black rounded-2xl flex items-center justify-center border border-primary/20 overflow-hidden relative">
-                <img src="/tomo-preview.png" alt="ToMo Interface" className="w-full h-full object-contain p-4 absolute inset-0 z-10" onError={(e) => { (e.target as HTMLImageElement).style.display = 'none'; }} />
+                <img src="/tomo-preview.png" alt="ToMo Interface" className="w-full h-full object-contain p-4 absolute inset-0 z-10" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
                 <div className="text-center absolute inset-0 flex flex-col items-center justify-center pointer-events-none z-0">
                   <Stethoscope size={80} className="text-primary mx-auto mb-4 animate-float" />
                 </div>

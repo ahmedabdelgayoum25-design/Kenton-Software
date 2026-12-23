@@ -1,3 +1,4 @@
+// app/page.tsx
 "use client";
 import { useEffect, useState } from "react";
 import { WelcomeModal } from "@/components/WelcomeModal";
